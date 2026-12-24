@@ -1198,5 +1198,35 @@
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
     "experience": "Student position (MSc/PhD student)",
     "discovered_at": "2026-12-24T11:39:49.899900+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "Junior Design Verification Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa / Herzliya",
+    "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
+    "experience": "Junior position requiring B.Sc. with Python/C/C++ or scripting languages, matching 0-2 YOE.",
+    "discovered_at": "2026-12-24T20:05:48.801608+00:00"
+  },
+  {
+    "company": "Mobileye",
+    "title": "Support & Reliability Engineer- Temporary Position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Jerusalem, Israel",
+    "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
+    "experience": "No minimum years of experience specified; requires strong technical skills and Python",
+    "discovered_at": "2026-12-24T20:06:29.205556+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת בדיקות אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו / פתח תקווה",
+    "url": "https://logica-it.com/jobs/22148270/",
+    "experience": "At least 2 years of experience in automation testing",
+    "discovered_at": "2026-12-24T20:06:51.264366+00:00"
   }
 ]
