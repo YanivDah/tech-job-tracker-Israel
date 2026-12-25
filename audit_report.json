@@ -1,44 +1,38 @@
 {
   "last_run": {
-    "timestamp": "2026-12-25T14:04:55.187976+00:00",
+    "timestamp": "2026-12-25T20:01:41.234759+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 293,
-      "failed_scrapes": 65,
+      "successful_scrapes": 274,
+      "failed_scrapes": 84,
       "scrape_methods": {
-        "ats_api": 23,
-        "html": 268,
+        "ats_api": 22,
+        "html": 250,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 25,
+        "403": 24,
+        "SPA": 26,
         "Network exception: ConnectionError": 5,
-        "SPA": 6,
         "LinkedIn": 6,
         "429": 11,
         "Network exception: SSLError": 2,
-        "Blocked by server (HTTP 503)": 1,
         "HTTP error 247": 1,
+        "Timeout": 5,
         "HTTP error 400": 1,
-        "Timeout": 4,
-        "404": 1,
         "HTTP error 491": 1,
-        "HTTP error 502": 1
+        "HTTP error 202": 1,
+        "HTTP error 500": 1
       },
-      "broken_404": [
-        {
-          "name": "Papaya Global",
-          "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-        }
-      ]
+      "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 411,
-      "unseen_candidates": 364,
+      "candidate_links_found": 335,
+      "unseen_candidates": 287,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 165,
+      "rejected_excessive_min_yoe": 137,
       "rejected_location_gate": 76,
       "rejected_closed_posting": 3,
       "playwright_detail_fetch_cap_hits": 0
@@ -77,6 +71,12 @@
     ],
     "yoe_rejected_sample": [
       {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -99,12 +99,6 @@
         "title": "GenAI Security Researcher",
         "matched_phrase": "5+ years of hands-on",
         "url": "https://alice.io/positions/position-8c_47a"
-      },
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -114,65 +108,57 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Elbit Systems Ltd",
-        "url": "https://elbitsystemscareer.com/jobs/",
+        "company": "Amarel",
+        "url": "https://www.amarel.net/careers1/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Haat",
-        "url": "https://careers.haat.delivery/open-positions",
+        "company": "abra",
+        "url": "https://www.abra-it.com/en/career/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Kendago",
-        "url": "https://www.kendago.com/career/",
+        "company": "Bringup",
+        "url": "https://bringup.io/come-work-with-us/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
+        "company": "Cato Networks",
+        "url": "https://www.catonetworks.com/careers/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 15,
+      "batches_sent": 9,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Aman Group",
-          "title": "מפתח/ת Full Stack",
-          "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-full-stack/",
-          "location": "Jerusalem",
-          "experience": "No minimum YOE explicitly stated for a non-senior Full Stack role, qualifying for 0-2 range.",
-          "text_snippet": "לארגון ממשלתי גדול בירושלים דרוש/ה מפתח/ת Full Stackיום אחד מהביתתחומי אחריות:פיתוח רכיבי תוכנה בצד הלקוח והשרת בהתאם לאפיונים ולדרישות המערכת. ביצוע משימות פיתוח מורכבות, תכנון ועיצוב רכיבי תוכנה. עבודה בשיתוף פעולה עם צוותי פיתוח ומנתחי מערכות, תוך הנחיה מקצועית של מפתחים בצוות. תחזוקה שוטפת, איתור ופתרון תקלות ומתן מענה למערכות קריטיות בעלות חשיבות מבצעית."
+          "company": "Papaya Global",
+          "title": "AI GTM Engineer Location London",
+          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
+          "location": "Israel",
+          "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
         },
         {
-          "company": "Amarel",
-          "title": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI",
-          "url": "https://www.amarel.net/careers1/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%aa%d7%a8%d7%97%d7%99%d7%a9%d7%99%d7%9d-%d7%95%d7%9e%d7%a4%d7%a2%d7%99%d7%9c-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%90%d7%99%d7%9e%d7%95%d7%9f-%d7%9e%d7%91/",
-          "location": "Tel Aviv / Israel",
-          "experience": "Suitable for students / entry-level (0-2 YOE)",
-          "text_snippet": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI - אמרל\nדלג לתוכן\nדף הבית\nאודות\nשירותים\nתיעוד ניהול ופיתוח ידע\nאימונים ומערכות אימון\nאחזקת מערכות\nושירות לקוח\nאינטגרציה וניסויים\nשירותי הנדסה\nקריירה\nקריירה\nמשרות פתוחות\nמשרות סטודנטים\nבלוג\nצור קשר\nכניסת עובדים\nמפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI\nמפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI\nאימונים וסימולטורים\nאימונים וסימולטורים\nתיאור המשרה:\nחברת אמרל מגייסת מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI להשתלבות בצוות טכנולוגי במסגרת פרויקט חדש הנמצא בשלבי הקמה והטמעה במנהלת פיקוד העורף.\nהתפקיד משלב עבודה עם כלי בינה מלאכותית מתקד"
-        },
-        {
-          "company": "Fetcherr",
-          "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
-          "location": "Netanya",
-          "experience": "Minimum 2 years of commercial experience (fits 0-2 YOE range)",
-          "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr"
-        },
-        {
-          "company": "Fetcherr",
-          "title": "AI Data Engineer Data Science Tel Aviv Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-16_773",
-          "location": "Tel Aviv",
-          "experience": "Minimum 2 years of commercial experience (fits 0-2 YOE range)",
-          "text_snippet": "AI Data Engineer - Tel Aviv | Fetcherr\nData Science\nTel Aviv\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is indus"
+          "company": "Papaya Global",
+          "title": "AI GTM Engineer Location Spain",
+          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
+          "location": "Israel",
+          "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
         }
       ],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -204,14 +190,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -254,51 +232,58 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
-      "final_approved_count": 4
+      "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "מהלך הריצה מציג יכולת איתור תקינה של משרות entry-level תואמות (4 משרות אושרו בהצלחה), אך סובל מצווארי בקבוק משמעותיים: 65 כשלונות סריקה (בעיקר שגיאות 403 וחסמי SPA) מונעים גישה למעסיקים מרכזיים כמו אמזון ואלביט. בנוסף, רף מיקום קשיח וסינון ניסיון מחמיר (165 פסילות) מצביעים על צורך בשיפור דיוק החילוץ.",
+    "demoted_false_positives": [
+      {
+        "company": "Papaya Global",
+        "title": "AI GTM Engineer Location London",
+        "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
+        "location": "Israel",
+        "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+        "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
+        "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles and is under excluded roles or non-target.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      },
+      {
+        "company": "Papaya Global",
+        "title": "AI GTM Engineer Location Spain",
+        "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
+        "location": "Israel",
+        "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+        "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
+        "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
+    ],
+    "conclusions": "ריצת הזחילה סובלת מכשל משמעותי באיכות הסינון של מודל ה-AI, אשר אישר משרות שאינן שייכות לתפקידי הפיתוח המוגדרים (כגון משרות שיווק ואסטרטגיה), וממילות מפתח מיקום שגויות. בנוסף, יש אחוז כישלונות גבוה בזחילת אתרים (84 כישלונות, בעיקר בשל חסימות 403 ודפי SPA) ובעיות סינון מיקום שפסלו משרות רלוונטיות.",
     "recommendations": [
-      "יש לטפל ב-25 שגיאות ה-403 וחסמי ה-SPA (לדוגמה באמזון ואלביט) באמצעות עדכון כלי הסריקה או תמיכה טובה יותר ב-Playwright כדי להקטין את כמות הכשלונות הטכניים.",
-      "מומלץ לבחון מחדש את שער דחיית המיקום (76 נדחו), שכן דגימות כמו Buildots ו-Fullpath מראות שחלק מהמשרות בישראל או בחו\"ל נפסלות עקב ניתוח שגוי של מחרוזות מיקום מורכבות.",
-      "יש לכוונן את חילוץ שנות הניסיון (165 נדחו בגלל YOE) כדי לוודא שמשרות עם דרישות גבוליות או מעורפלות אינן נפסלות אוטומטית שלא בצדק."
+      "יש לעדכן את פרומפט ה-AI או להוסיף שכבת ולדידציה נוקשה יותר כדי לוודא שמועמדים מאושרים תואמים בפועל ל-target_roles ונמנעים מתפקידי Marketing/Strategy כמו 'AI GTM Engineer'.",
+      "יש לטפל בבעיות ה-SPA ובעיות הגישה (26 שגיאות SPA ו-24 שגיאות 403) על ידי שילוב כלי רינדור מתקדמים (כגון Playwright) כברירת מחדל לאתרים בעייתיים.",
+      "יש לשפר את מודול זיהוי המיקום (location_gate), שכן נצפו פסילות שגויות של משרות בישראל עקב זיהוי לקוי של מחרוזות מיקום בדפי קריירה גלובליים."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": true,
+        "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": true,
-        "reason": "Specific Full Stack role located in Jerusalem, Israel, matching 0-2 YOE criteria with no senior title indicators."
+        "approved": false,
+        "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles and is under excluded roles or non-target."
       },
       {
         "job_index": 2,
         "is_single_specific_job": true,
-        "is_target_role": true,
+        "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": true,
-        "reason": "Specific AI training systems developer role in Tel Aviv, Israel, suitable for entry-level/students without senior title."
-      },
-      {
-        "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "AI Data Engineer in Netanya, Israel, matching target roles and explicitly stating 2 years experience fitting 0-2 YOE range."
-      },
-      {
-        "job_index": 4,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "AI Data Engineer in Tel Aviv, Israel, matching target roles and fitting the 0-2 YOE range."
+        "approved": false,
+        "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles."
       }
     ],
     "audit_status": "completed"
@@ -1306,6 +1291,295 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "AI Data Engineer in Tel Aviv, Israel, matching target roles and fitting the 0-2 YOE range."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-25T20:01:41.234759+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 274,
+        "failed_scrapes": 84,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 250,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "SPA": 26,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 5,
+          "HTTP error 400": 1,
+          "HTTP error 491": 1,
+          "HTTP error 202": 1,
+          "HTTP error 500": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 335,
+        "unseen_candidates": 287,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 137,
+        "rejected_location_gate": 76,
+        "rejected_closed_posting": 3,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "abra",
+          "url": "https://www.abra-it.com/en/career/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Cato Networks",
+          "url": "https://www.catonetworks.com/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 9,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Papaya Global",
+            "title": "AI GTM Engineer Location London",
+            "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
+            "location": "Israel",
+            "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+            "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
+          },
+          {
+            "company": "Papaya Global",
+            "title": "AI GTM Engineer Location Spain",
+            "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
+            "location": "Israel",
+            "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+            "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Papaya Global",
+          "title": "AI GTM Engineer Location London",
+          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
+          "location": "Israel",
+          "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
+          "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles and is under excluded roles or non-target.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        },
+        {
+          "company": "Papaya Global",
+          "title": "AI GTM Engineer Location Spain",
+          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
+          "location": "Israel",
+          "experience": "Not explicitly specified, but accepts junior/hands-on profile via Python/JavaScript and automation tools",
+          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
+          "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת מכשל משמעותי באיכות הסינון של מודל ה-AI, אשר אישר משרות שאינן שייכות לתפקידי הפיתוח המוגדרים (כגון משרות שיווק ואסטרטגיה), וממילות מפתח מיקום שגויות. בנוסף, יש אחוז כישלונות גבוה בזחילת אתרים (84 כישלונות, בעיקר בשל חסימות 403 ודפי SPA) ובעיות סינון מיקום שפסלו משרות רלוונטיות.",
+      "recommendations": [
+        "יש לעדכן את פרומפט ה-AI או להוסיף שכבת ולדידציה נוקשה יותר כדי לוודא שמועמדים מאושרים תואמים בפועל ל-target_roles ונמנעים מתפקידי Marketing/Strategy כמו 'AI GTM Engineer'.",
+        "יש לטפל בבעיות ה-SPA ובעיות הגישה (26 שגיאות SPA ו-24 שגיאות 403) על ידי שילוב כלי רינדור מתקדמים (כגון Playwright) כברירת מחדל לאתרים בעייתיים.",
+        "יש לשפר את מודול זיהוי המיקום (location_gate), שכן נצפו פסילות שגויות של משרות בישראל עקב זיהוי לקוי של מחרוזות מיקום בדפי קריירה גלובליים."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles and is under excluded roles or non-target."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Role belongs to Strategy/Marketing (AI GTM Engineer), which does not match target technical roles."
         }
       ],
       "audit_status": "completed"
