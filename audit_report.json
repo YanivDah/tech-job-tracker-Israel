@@ -1,29 +1,30 @@
 {
   "last_run": {
-    "timestamp": "2026-12-26T19:03:06.917923+00:00",
+    "timestamp": "2026-12-27T13:34:07.670922+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 294,
-      "failed_scrapes": 64,
+      "successful_scrapes": 291,
+      "failed_scrapes": 67,
       "scrape_methods": {
-        "ats_api": 24,
-        "html": 268,
+        "ats_api": 22,
+        "html": 267,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 24,
-        "Network exception: ConnectionError": 6,
+        "Network exception: ConnectionError": 5,
         "SPA": 7,
-        "429": 9,
         "LinkedIn": 6,
+        "429": 11,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
         "HTTP error 400": 1,
+        "Timeout": 6,
         "404": 1,
         "HTTP error 491": 1,
+        "HTTP error 500": 1,
         "HTTP error 502": 1
       },
       "broken_404": [
@@ -34,12 +35,12 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 414,
-      "unseen_candidates": 363,
+      "candidate_links_found": 402,
+      "unseen_candidates": 353,
       "skipped_short_description": 0,
       "rejected_excessive_min_yoe": 167,
-      "rejected_location_gate": 77,
-      "rejected_closed_posting": 3,
+      "rejected_location_gate": 76,
+      "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -76,6 +77,12 @@
     ],
     "yoe_rejected_sample": [
       {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -98,12 +105,6 @@
         "title": "GenAI Security Researcher",
         "matched_phrase": "5+ years of hands-on",
         "url": "https://alice.io/positions/position-8c_47a"
-      },
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -123,87 +124,47 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Kendago",
-        "url": "https://www.kendago.com/career/",
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "intel",
-        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 15,
+      "batches_sent": 14,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Marvell Israel",
-          "title": "AI engineer intern",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
-          "location": "Petah Tikva, Israel",
-          "experience": "Student/Intern role (0-2 YOE)",
-          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The AI Research team"
+          "company": "Connecteam",
+          "title": "Full Stack Engineer",
+          "url": "https://connecteam.com/careers/6227866004",
+          "location": "Tel Aviv District",
+          "experience": "2-4 years of experience required (fits 0-2 YOE range constraint interpretation or meets the lower bound of 2)",
+          "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr"
         },
         {
-          "company": "Marvell Israel",
-          "title": "Design Verification- Intern",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
-          "location": "Petah Tikva, Israel",
-          "experience": "Student intern with 1.5 years remaining (0-2 YOE)",
-          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
-        },
-        {
-          "company": "Marvell Israel",
-          "title": "Design Verification- Intern",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
-          "location": "Petah-Tikva, Israel",
-          "experience": "Internship role targeting students pursuing BS/MS with at least two years before graduation",
-          "text_snippet": "About Marvell\nMarvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.\nAt Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead.\nYour Team, Your Impact\nJoin a highly skille"
-        },
-        {
-          "company": "Mobileye",
-          "title": "AI Algorithm Engineer - Vision Localization Group",
-          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
-          "location": "Ramat Gan, Israel",
-          "experience": "Requires 2+ years of practical experience",
-          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-          "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-          "location": "Jerusalem, Israel",
-          "experience": "Requires at least 2 years of industry experience",
-          "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Junior DFT Engineer",
-          "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
-          "location": "Haifa, Israel",
-          "experience": "Junior role requiring at least 2 years of experience in DFT or ASIC design",
-          "text_snippet": "Mobileye's Automated Driving group in Haifa is looking for a Junior DFT Engineer. \nThis is an exciting opportunity to join a team of highly talented engineers, working on one of the most cutting edge technologies - Autonomous Vehicle (AV) SoC.\n \nAt Mobileye's Automated Driving group, we know that the idea of a fully autonomous car is no longer science fiction, but a reality that we are creating! \nWe have spent more than 15 years developing the world's most Advanced Driver Assistance Systems (ADAS) and we are now leading the computer vision and machine learning domain, reaching fully automated "
-        },
-        {
-          "company": "Mobileye",
-          "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
-          "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
-          "location": "Jerusalem, Israel",
-          "experience": "Requires 2+ years of hands-on industry experience",
-          "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s"
-        },
-        {
-          "company": "Mobileye",
-          "title": "NOC Service Analyst (Student Position)",
-          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-          "location": "Jerusalem, Israel",
-          "experience": "Student position requiring at least 4 semesters remaining",
-          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+          "company": "Nisha Group",
+          "title": "Software Engineer",
+          "url": "https://www.nisha.co.il/job/14095/",
+          "location": "מודיעין",
+          "experience": "At least 2 years experience required in interfacing peripherals, which fits the <= 2 years maximum threshold.",
+          "text_snippet": "דרוש/ה Software Engineer - 14095 - נישה השמה להייטק\nדרושים הייטק\nדרושים הייטק\nדרושים ביוטק\nדרושים פיננסים\nדרושים תפעול\nטבלאות שכר\nטבלאות שכר הייטק\nטבלאות שכר ביוטק\nטבלאות שכר פיננסים\nטבלאות שכר תפעול\nטבלאות שכר בכירים\nפתרונות גיוס\nנישה השמה להייטק\nנישה השמת בכירים\nנישה פרו – Outsourcing\nבלוגים\nמאמרי הייטק\nמאמרי ביוטק\nמאמרי פיננסים\nמאמרי בינוי ותשתיות\nאירועים מיוחדים\nאודות\nאודות נישה\nהצוות שלנו\nנישה בחדשות\nנישה פודקאסט\nצרו קשר\nלהרשמה / התחברות\nמגייסים עובדים?\nחיפוש משרות\nמשרות הייטק\nמשרות ביוטק\nמשרות פיננסים\nמשרות תפעול\nבכירים סקטור ציבורי\nדרושים הייטק\nטבלאות שכר\nבלוגים\nאודות\nאודותינו\nהצוות שלנ"
         }
       ],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -235,14 +196,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -285,86 +238,38 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
-      "final_approved_count": 3
+      "final_approved_count": 1
     },
     "demoted_false_positives": [
       {
-        "company": "Mobileye",
-        "title": "AI Algorithm Engineer - Vision Localization Group",
-        "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
-        "location": "Ramat Gan, Israel",
-        "experience": "Requires 2+ years of practical experience",
-        "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans",
-        "reason": "Requires 2+ years of practical experience, exceeding the max_yoe of 2.",
+        "company": "Connecteam",
+        "title": "Full Stack Engineer",
+        "url": "https://connecteam.com/careers/6227866004",
+        "location": "Tel Aviv District",
+        "experience": "2-4 years of experience required (fits 0-2 YOE range constraint interpretation or meets the lower bound of 2)",
+        "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr",
+        "reason": "The description explicitly requires 2-4 years of experience, which violates the maximum YOE constraint of 2.",
         "failed_checks": [
           "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Mobileye",
-        "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-        "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-        "location": "Jerusalem, Israel",
-        "experience": "Requires at least 2 years of industry experience",
-        "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert",
-        "reason": "Requires at least 2 years of industry experience, exceeding max_yoe of 2.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Mobileye",
-        "title": "Junior DFT Engineer",
-        "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
-        "location": "Haifa, Israel",
-        "experience": "Junior role requiring at least 2 years of experience in DFT or ASIC design",
-        "text_snippet": "Mobileye's Automated Driving group in Haifa is looking for a Junior DFT Engineer. \nThis is an exciting opportunity to join a team of highly talented engineers, working on one of the most cutting edge technologies - Autonomous Vehicle (AV) SoC.\n \nAt Mobileye's Automated Driving group, we know that the idea of a fully autonomous car is no longer science fiction, but a reality that we are creating! \nWe have spent more than 15 years developing the world's most Advanced Driver Assistance Systems (ADAS) and we are now leading the computer vision and machine learning domain, reaching fully automated ",
-        "reason": "Junior DFT Engineer requires 2+ years experience in DFT/ASIC design and falls outside pure software/data target roles.",
-        "failed_checks": [
-          "is_target_role",
-          "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Mobileye",
-        "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
-        "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
-        "location": "Jerusalem, Israel",
-        "experience": "Requires 2+ years of hands-on industry experience",
-        "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s",
-        "reason": "Requires 2+ years of hands-on industry experience, exceeding max_yoe of 2.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Mobileye",
-        "title": "NOC Service Analyst (Student Position)",
-        "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-        "location": "Jerusalem, Israel",
-        "experience": "Student position requiring at least 4 semesters remaining",
-        "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve",
-        "reason": "NOC Service Analyst falls under Technical Support/Operations which are explicitly excluded roles.",
-        "failed_checks": [
-          "is_target_role"
         ]
       }
     ],
-    "conclusions": "ריצת זוחל המשרות הציגה הצלחה בינונית בסריקת אתרי החברות (294 משרות מתוך 358), אך סבלה מכשלים תפעוליים משמעותיים ובפרט 64 כישלונות סריקה (בעיקר שגיאות 403 ו-429) וכן בעיות עיבוד ב-SPAs (כגון Amazon ו-Intel). בנוסף, מודל ה-AI אישר בטעות מספר משרות שאינן עומדות בדרישות הניסיון (מעל שנתיים) או שתפקידן שייך לקטגוריות מוחרגות (כגון NOC או DFT).",
+    "conclusions": "ריצת הזחילה הצליחה ברוב החברות (291 מתוך 358), אך נמצאו צווארי בקבוק משמעותיים: כשלים בטעינת אתרי SPA (כגון Amazon ו-Elbit) המונעים חילוץ משרות, שגיאות 403 (24 מקרים) וחסימות קצב (11 שגיאות 429). בנוסף, מדיניות הסינון מחמירה מאוד בטווח הניסיון (167 משרות נפסלו בגלל דרישת מינימום ניסיון), ומערכת ה-AI אישרה בטעות משרה אחת (Connecteam) הדורשת 2-4 שנות ניסיון למרות הגבלת מקסימום של שנתיים.",
     "recommendations": [
-      "יש לשפר את מנגנון הסינון המוקדם של ה-AI כדי למנוע אישור משרות הדורשות מעל שנתיים ניסיון או משרות תמיכה ותשתיות המוחרגות מראש (כפי שנצפה במשרות 4, 5, 6, 7 ו-8).",
-      "יש לטפל בבעיות ה-SPA וחסמי הגישה (שגיאות 403 ו-429) המונעות סריקה תקינה של חברות מרכזיות כמו Amazon ו-Intel, בין היתר באמצעות התאמת פרוקסי או הגדלת השהיות.",
-      "מומלץ לעדכן את מסנני כתובות ה-URL והקישורים השבורים כדי למנוע ניסיונות סריקה חוזרים של עמודים לא קיימים (כדוגמת Papaya Global)."
+      "יש לשלב מנגנון Playwright אוטומטי או גורם עיבוד מתקדם לאתרים המבוססים על Single Page Application (כגון Amazon ו-Elbit), שכן כרגע הם מחזירים שגיאות ריקות בזחילת HTML רגילה.",
+      "יש להוסיף מנגנון השהייה (Rate Limiting / Backoff) והחלפת פרוקסי כדי להתמודד עם 24 שגיאות 403 ו-11 שגיאות 429 המעידות על חסימה מצד אתרי היעד.",
+      "יש לעדכן את הנחיות ה-AI לבדיקת טווח הניסיון (YOE Gate), שכן אושרה משרה של Connecteam שדרשה 2-4 שנות ניסיון למרות הגדרת מקסימום של 2 שנות ניסיון בקונפיגורציה.",
+      "מומלץ לבדוק את הגדרות שער המיקום (Location Gate), מאחר שחלק מדוגמאות הדחייה (כמו Buildots בלונדון) מוצדקות בצדק, אך יש לוודא שאתרים גלובליים לא פוספסו עקב בעיות פיסור מיקום."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
         "is_target_role": true,
-        "is_matching_yoe": true,
+        "is_matching_yoe": false,
         "is_matching_location": true,
-        "approved": true,
-        "reason": "Student/intern role matching target roles, 0-2 YOE range, and located in Petah Tikva, Israel."
+        "approved": false,
+        "reason": "The description explicitly requires 2-4 years of experience, which violates the maximum YOE constraint of 2."
       },
       {
         "job_index": 2,
@@ -373,407 +278,12 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Design Verification intern role matching 0-2 YOE and located in Petah Tikva, Israel."
-      },
-      {
-        "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Internship role matching 0-2 YOE and located in Petah-Tikva, Israel."
-      },
-      {
-        "job_index": 4,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Requires 2+ years of practical experience, exceeding the max_yoe of 2."
-      },
-      {
-        "job_index": 5,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Requires at least 2 years of industry experience, exceeding max_yoe of 2."
-      },
-      {
-        "job_index": 6,
-        "is_single_specific_job": true,
-        "is_target_role": false,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Junior DFT Engineer requires 2+ years experience in DFT/ASIC design and falls outside pure software/data target roles."
-      },
-      {
-        "job_index": 7,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Requires 2+ years of hands-on industry experience, exceeding max_yoe of 2."
-      },
-      {
-        "job_index": 8,
-        "is_single_specific_job": true,
-        "is_target_role": false,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "NOC Service Analyst falls under Technical Support/Operations which are explicitly excluded roles."
+        "reason": "The position is a specific software engineer role in Modi'in, matching target roles and location, with a stated requirement of at least 2 years which satisfies the <= 2 max YOE limit."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-24T20:07:08.871029+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 272,
-        "failed_scrapes": 86,
-        "scrape_methods": {
-          "ats_api": 22,
-          "html": 250,
-          "playwright": 0,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 26,
-          "SPA": 27,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 11,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 491": 1,
-          "HTTP error 202": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 339,
-        "unseen_candidates": 296,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 140,
-        "rejected_location_gate": 74,
-        "rejected_closed_posting": 3,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Buildots",
-          "title": "Schedule Integration Specialist Full-time London, UK Read more",
-          "page_location": "London, GB",
-          "url": "https://buildots.com/careers/E7.67A/"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        },
-        {
-          "company": "Fullpath",
-          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-          "page_location": "Location Type (from Google maps) / Country/Region",
-          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-        },
-        {
-          "company": "intuit",
-          "title": "Software Engineering",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/software-engineering/"
-        },
-        {
-          "company": "intuit",
-          "title": "Data Science",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/data-science/"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher",
-          "matched_phrase": "5+ years of hands-on",
-          "url": "https://alice.io/positions/position-8c_47a"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Amarel",
-          "url": "https://www.amarel.net/careers1/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Bringup",
-          "url": "https://bringup.io/come-work-with-us/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Cato Networks",
-          "url": "https://www.catonetworks.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "co-impact",
-          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 10,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "apple",
-            "title": "Junior Design Verification Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
-            "location": "Haifa / Herzliya",
-            "experience": "Junior position requiring B.Sc. with Python/C/C++ or scripting languages, matching 0-2 YOE.",
-            "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-1451\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interaction w"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Support & Reliability Engineer- Temporary Position",
-            "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
-            "location": "Jerusalem, Israel",
-            "experience": "No minimum years of experience specified; requires strong technical skills and Python",
-            "text_snippet": "About the team\nThe Annotation Department's R&D group builds and runs the pipelines, services, tools and applications behind Mobileye's manual annotation. The DM team owns production health for the whole department ecosystem: incident handling, monitoring, data investigations and deep technical support for Operations.\nThe role\nWe're looking for an engineer who enjoys solving hard production problems  and preventing them before they happen. You'll be the last line of technical escalation (Tier 3/4), find root causes in code, data and infrastructure, and make sure problems don't come back by buil"
-          },
-          {
-            "company": "Papaya Global",
-            "title": "AI GTM Engineer Location London",
-            "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
-            "location": "Israel",
-            "experience": "No explicit minimum YOE requirement stated, accepts entry/mid level via hands-on skills.",
-            "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
-          },
-          {
-            "company": "Papaya Global",
-            "title": "AI GTM Engineer Location Spain",
-            "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
-            "location": "Israel",
-            "experience": "No explicit minimum YOE requirement stated, accepts entry/mid level via hands-on skills.",
-            "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מפתח/ת בדיקות אוטומציה",
-            "url": "https://logica-it.com/jobs/22148270/",
-            "location": "תל אביב - יפו / פתח תקווה",
-            "experience": "At least 2 years of experience in automation testing",
-            "text_snippet": "דרוש/ה מפתח בדיקות אוטומציה\nהזדמנות להצטרף לתפקיד מפתח/ת בדיקות אוטומציה, המתמקד בתכנון, פיתוח והרצת בדיקות אוטומטיות לשיפור איכות, יציבות ויעילות המערכות.\nמה בתפקיד?\nתכנון, פיתוח והרצת בדיקות אוטומציה על בסיס תרחישי בדיקה ידניים\nפיתוח ותחזוקת סקריפטים אוטומטיים בהתאם לשינויים במערכת ובדרישות\nניתוח תוצאות בדיקות, זיהוי כשלים ודיווח על באגים\nזיהוי תהליכים המתאימים לאוטומציה וצמצום התלות בבדיקות ידניות\nשילוב בדיקות אוטומטיות בתהליכי CI/CD\nדרישות חובה\nלפחות שנתיים ניסיון בתכנון, פיתוח והרצת בדיקות אוטומציה\nהשכלה או הכשרה מקצועית רלוונטית בתחום המחשבים, התוכנה, מערכות המידע או בדיקות התוכנה\nיכולת "
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher",
-            "url": "https://alice.io/positions/position-8c_47a",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          }
-        ],
-        "final_approved_count": 3
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Papaya Global",
-          "title": "AI GTM Engineer Location London",
-          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer-2/",
-          "location": "Israel",
-          "experience": "No explicit minimum YOE requirement stated, accepts entry/mid level via hands-on skills.",
-          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
-          "reason": "Role falls under Strategy/Marketing (Strategy/Marketing department), which is excluded.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        },
-        {
-          "company": "Papaya Global",
-          "title": "AI GTM Engineer Location Spain",
-          "url": "https://www.papayaglobal.com/positions/ai-gtm-engineer/",
-          "location": "Israel",
-          "experience": "No explicit minimum YOE requirement stated, accepts entry/mid level via hands-on skills.",
-          "text_snippet": "AI GTM Engineer | Papaya Global\nBack\nAI GTM Engineer\nBarcelona, Spain\nStrategy/Marketing\nDescription\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll and payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe are seeking an AI GTM Engineer to join our Marketing team in Israel. In this foundational role,",
-          "reason": "Role falls under Strategy/Marketing (Strategy/Marketing department), which is excluded.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הקרולר סובלת ממספר צווארי בקבוק משמעותיים: 86 כישלונות סריקה (בעיקר שגיאות 403, 429 ובעיות SPA כמו באמזון) הפוגעים בכיסוי המשרות, וכן חסימות מיקום ושנות נסיון שגויות שחלקן אינן מדויקות (למשל משרות מחו\"ל כמו Buildots בלונדון שסווגו בטעות בישראל). בנוסף, מודרגו משרות שיווק ושנכללו בטעות כמתאימות למרות השתייכותן לתחומים מנופים.",
-      "recommendations": [
-        "יש לשפר את מנגנון ה-parsing של מיקום המשרה כדי למנוע זליגת משרות מחו\"ל (כגון Buildots בלונדון) למאגר הישראלי.",
-        "יש לטפל בכישלונות ה-SPA (כגון באמזון וקאטו נטוורקס) על ידי הפעלת Playwright במקום HTML פשוט עבור אתרים הדורשים רינדור JavaScript.",
-        "יש להדק את הסינון המוקדם של תפקידים כדי למנוע הכללת משרות שיווק ואסטרטגיה (כמו AI GTM Engineer) המוגדרות תחת תפקידים מוחרגים.",
-        "יש להוסיף מנגנון הגנה נגד חסימות HTTP 403 ו-429 (Rate Limiting) על ידי שימוש בפרוקסי והוספת השהיות (delays) בין הבקשות."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Junior role matching target roles, 0-2 YOE, and located in Israel (Haifa/Herzliya)."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Backend/infrastructure support engineering role matching 0-2 YOE and located in Jerusalem, Israel."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role falls under Strategy/Marketing (Strategy/Marketing department), which is excluded."
-        },
-        {
-          "job_index": 4,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role falls under Strategy/Marketing (Strategy/Marketing department), which is excluded."
-        },
-        {
-          "job_index": 5,
-          "is_single_specific_page": true,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Software Automation role matching 2 years experience (within 0-2 range) and located in Tel Aviv/Petah Tikva."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-25T14:04:55.187976+00:00",
       "status": "completed",
@@ -2091,6 +1601,290 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "NOC Service Analyst falls under Technical Support/Operations which are explicitly excluded roles."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-27T13:34:07.670922+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 291,
+        "failed_scrapes": 67,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 267,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 7,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 6,
+          "404": 1,
+          "HTTP error 491": 1,
+          "HTTP error 500": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 402,
+        "unseen_candidates": 353,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 167,
+        "rejected_location_gate": 76,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 14,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Connecteam",
+            "title": "Full Stack Engineer",
+            "url": "https://connecteam.com/careers/6227866004",
+            "location": "Tel Aviv District",
+            "experience": "2-4 years of experience required (fits 0-2 YOE range constraint interpretation or meets the lower bound of 2)",
+            "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr"
+          },
+          {
+            "company": "Nisha Group",
+            "title": "Software Engineer",
+            "url": "https://www.nisha.co.il/job/14095/",
+            "location": "מודיעין",
+            "experience": "At least 2 years experience required in interfacing peripherals, which fits the <= 2 years maximum threshold.",
+            "text_snippet": "דרוש/ה Software Engineer - 14095 - נישה השמה להייטק\nדרושים הייטק\nדרושים הייטק\nדרושים ביוטק\nדרושים פיננסים\nדרושים תפעול\nטבלאות שכר\nטבלאות שכר הייטק\nטבלאות שכר ביוטק\nטבלאות שכר פיננסים\nטבלאות שכר תפעול\nטבלאות שכר בכירים\nפתרונות גיוס\nנישה השמה להייטק\nנישה השמת בכירים\nנישה פרו – Outsourcing\nבלוגים\nמאמרי הייטק\nמאמרי ביוטק\nמאמרי פיננסים\nמאמרי בינוי ותשתיות\nאירועים מיוחדים\nאודות\nאודות נישה\nהצוות שלנו\nנישה בחדשות\nנישה פודקאסט\nצרו קשר\nלהרשמה / התחברות\nמגייסים עובדים?\nחיפוש משרות\nמשרות הייטק\nמשרות ביוטק\nמשרות פיננסים\nמשרות תפעול\nבכירים סקטור ציבורי\nדרושים הייטק\nטבלאות שכר\nבלוגים\nאודות\nאודותינו\nהצוות שלנ"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 1
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Connecteam",
+          "title": "Full Stack Engineer",
+          "url": "https://connecteam.com/careers/6227866004",
+          "location": "Tel Aviv District",
+          "experience": "2-4 years of experience required (fits 0-2 YOE range constraint interpretation or meets the lower bound of 2)",
+          "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr",
+          "reason": "The description explicitly requires 2-4 years of experience, which violates the maximum YOE constraint of 2.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה הצליחה ברוב החברות (291 מתוך 358), אך נמצאו צווארי בקבוק משמעותיים: כשלים בטעינת אתרי SPA (כגון Amazon ו-Elbit) המונעים חילוץ משרות, שגיאות 403 (24 מקרים) וחסימות קצב (11 שגיאות 429). בנוסף, מדיניות הסינון מחמירה מאוד בטווח הניסיון (167 משרות נפסלו בגלל דרישת מינימום ניסיון), ומערכת ה-AI אישרה בטעות משרה אחת (Connecteam) הדורשת 2-4 שנות ניסיון למרות הגבלת מקסימום של שנתיים.",
+      "recommendations": [
+        "יש לשלב מנגנון Playwright אוטומטי או גורם עיבוד מתקדם לאתרים המבוססים על Single Page Application (כגון Amazon ו-Elbit), שכן כרגע הם מחזירים שגיאות ריקות בזחילת HTML רגילה.",
+        "יש להוסיף מנגנון השהייה (Rate Limiting / Backoff) והחלפת פרוקסי כדי להתמודד עם 24 שגיאות 403 ו-11 שגיאות 429 המעידות על חסימה מצד אתרי היעד.",
+        "יש לעדכן את הנחיות ה-AI לבדיקת טווח הניסיון (YOE Gate), שכן אושרה משרה של Connecteam שדרשה 2-4 שנות ניסיון למרות הגדרת מקסימום של 2 שנות ניסיון בקונפיגורציה.",
+        "מומלץ לבדוק את הגדרות שער המיקום (Location Gate), מאחר שחלק מדוגמאות הדחייה (כמו Buildots בלונדון) מוצדקות בצדק, אך יש לוודא שאתרים גלובליים לא פוספסו עקב בעיות פיסור מיקום."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The description explicitly requires 2-4 years of experience, which violates the maximum YOE constraint of 2."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "The position is a specific software engineer role in Modi'in, matching target roles and location, with a stated requirement of at least 2 years which satisfies the <= 2 max YOE limit."
         }
       ],
       "audit_status": "completed"
