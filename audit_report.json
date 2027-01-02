@@ -1,27 +1,27 @@
 {
   "last_run": {
-    "timestamp": "2027-01-02T13:58:23.385390+00:00",
+    "timestamp": "2027-01-02T19:38:58.067268+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 291,
-      "failed_scrapes": 67,
+      "successful_scrapes": 293,
+      "failed_scrapes": 65,
       "scrape_methods": {
-        "ats_api": 22,
-        "html": 267,
+        "ats_api": 25,
+        "html": 266,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 26,
         "Network exception: ConnectionError": 5,
-        "SPA": 6,
-        "429": 11,
+        "SPA": 7,
         "LinkedIn": 6,
+        "429": 8,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
         "HTTP error 400": 1,
+        "Timeout": 5,
         "404": 1,
         "HTTP error 500": 1,
         "HTTP error 491": 1,
@@ -35,10 +35,10 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 398,
-      "unseen_candidates": 350,
+      "candidate_links_found": 404,
+      "unseen_candidates": 356,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 163,
+      "rejected_excessive_min_yoe": 166,
       "rejected_location_gate": 77,
       "rejected_closed_posting": 1,
       "playwright_detail_fetch_cap_hits": 0
@@ -124,13 +124,13 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Kendago",
-        "url": "https://www.kendago.com/career/",
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
         "reason": "No job links found after rendering"
       }
     ],
@@ -140,12 +140,12 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "opisoft",
-          "title": "Implementation Specialist",
-          "url": "https://opisoft.com/career/implementation-specialist/",
-          "location": "Israel",
-          "experience": "1 year of experience required",
-          "text_snippet": "ארגון רפואי באזור המרכז מגייס רפרנט/ית מערכת להובלת פרויקטי הטמעה.\nהתפקיד משלב עבודה עם לקוחות פנים־ארגוניים וגורמים עסקיים, זיהוי צרכים ותרגומם לדרישות מערכת ולמסמכי אפיון. במסגרת התפקיד, הובלת פרויקטי הטמעה מקצה לקצה — משלב הבנת הצרכים והגדרת הפתרון ועד ליישום בפועל, לצד ליווי ומתן מענה שוטף לאורך חיי הפרויקט.\n– שנה ניסיון בתפקיד רפרנט/ית מערכת / הטמעת מערכות\n– יכולת עבודה טכנית\n– אוריינטציה שירותית ויכולת עבודה מול לקוחות\n– ניסיון בעבודה עם מערכות מידע וכתיבת מסמכי אפיון"
+          "company": "Mobileye",
+          "title": "Signal and Power Integrity Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+          "location": "Haifa",
+          "experience": "At least 2 years",
+          "text_snippet": "You will join a relatively small team of talented and experienced Signal/Power Integrity (SI/PI) & Electrical Validation engineers with wide scope of responsibility, from Pre-Silicon SI/PI simulations to Post-Silicon Electrical validation and debugging, covering all High-Speed interfaces and Power Delivery of Mobileye EyeQ ASIC products.\n\nWhat will your job look like:\nYou will deal with design, simulations, optimization and debugging of high-speed interfaces - like LPDDR4/5/6, PCIe Gen4/5, M/C/DPHY, Multi Giga-Bit Ethernet, High-Speed interfaces over Power Cables, Power Delivery Networks.\nYou "
         }
       ],
       "rejected_sample": [
@@ -234,24 +234,23 @@
     },
     "demoted_false_positives": [
       {
-        "company": "opisoft",
-        "title": "Implementation Specialist",
-        "url": "https://opisoft.com/career/implementation-specialist/",
-        "location": "Israel",
-        "experience": "1 year of experience required",
-        "text_snippet": "ארגון רפואי באזור המרכז מגייס רפרנט/ית מערכת להובלת פרויקטי הטמעה.\nהתפקיד משלב עבודה עם לקוחות פנים־ארגוניים וגורמים עסקיים, זיהוי צרכים ותרגומם לדרישות מערכת ולמסמכי אפיון. במסגרת התפקיד, הובלת פרויקטי הטמעה מקצה לקצה — משלב הבנת הצרכים והגדרת הפתרון ועד ליישום בפועל, לצד ליווי ומתן מענה שוטף לאורך חיי הפרויקט.\n– שנה ניסיון בתפקיד רפרנט/ית מערכת / הטמעת מערכות\n– יכולת עבודה טכנית\n– אוריינטציה שירותית ויכולת עבודה מול לקוחות\n– ניסיון בעבודה עם מערכות מידע וכתיבת מסמכי אפיון",
-        "reason": "The role 'Implementation Specialist' (Implementation / System Analyst) does not match the target roles config (Software Development, Engineering, Backend, Frontend, Fullstack, Data, Automation, Integration).",
+        "company": "Mobileye",
+        "title": "Signal and Power Integrity Engineer",
+        "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+        "location": "Haifa",
+        "experience": "At least 2 years",
+        "text_snippet": "You will join a relatively small team of talented and experienced Signal/Power Integrity (SI/PI) & Electrical Validation engineers with wide scope of responsibility, from Pre-Silicon SI/PI simulations to Post-Silicon Electrical validation and debugging, covering all High-Speed interfaces and Power Delivery of Mobileye EyeQ ASIC products.\n\nWhat will your job look like:\nYou will deal with design, simulations, optimization and debugging of high-speed interfaces - like LPDDR4/5/6, PCIe Gen4/5, M/C/DPHY, Multi Giga-Bit Ethernet, High-Speed interfaces over Power Cables, Power Delivery Networks.\nYou ",
+        "reason": "The role 'Signal and Power Integrity Engineer' does not match the configured target roles (Software Development, Software Engineer, Graduate Software Engineer, Backend, Frontend, Fullstack, Data Engineering, Software Automation, Integration Development).",
         "failed_checks": [
           "is_target_role"
         ]
       }
     ],
-    "conclusions": "המערכת סובלת מבעיות דיוק בסינון התפקידים (False Positives) כאשר משרה שאינה תואמת את הגדרת התפקידים (Implementation Specialist) אושרה בטעות, ומנגנון הסינון פספס אותה. בנוסף, יש אחוז כישלון גבוה בסריקה (67 מתוך 358 חברות), בין היתר עקב חסימות 403 (26 מקרים), שגיאות קצב 429 ובעיות עמודים דינמיים (SPA), מה שמצמצם משמעותית את כמות המשרות הפוטנציאליות המגיעות לניתוח.",
+    "conclusions": "ריצת הזחילה סובלת מכשלים משמעותיים בסינון משרות, שכן המשרה היחידה שאושרה על ידי המערכת נפסלת בשלב השיפוט השני עקב אי-התאמה לתפקידי היעד המוגדרים. בנוסף, ישנם צווארי בקבוק טכנולוגיים כמו כישלונות רינדור באתרי SPA (כמו אמזון ואלביט) וחסימות HTTP 403 המונעות גישה למספר חברות.",
     "recommendations": [
-      "יש לחזק את מנגנון ה-AI או הכללים הדטרמיניסטיים לסינון ראשוני, כך שמשרות שאינן בקטגוריות היעד המוגדרות (כגון Implementation/IT) ידחו אוטומטית, כפי שקרה במקרה של Opisoft.",
-      "לשפר את הטיפול בחסימות 403 ו-429 (למשל על ידי שימוש בפרוקסי מתחלף, הגדלת השהיות בין בקשות ועדכון User-Agents) כדי להקטין את כמות כישלונות הסריקה שעמדה על 67 חברות.",
-      "לטפל ב-6 אתרי SPA שנכשלו בחילוץ קישורים (כגון Amazon ו-Elbit) באמצעות מעבר לשימוש ב-Playwright באופן רחב יותר עבור אתרים אלו.",
-      "לבחון מחדש את הסיבות לדחיית 77 משרות בשער המיקום (location_gate) ו-163 בשער הניסיון, כדי לוודא שאין פספוס של משרות רלוונטיות עקב זיהוי מיקום שגוי (כפי שנצפה בדגימות בהן כתובת האתר כללה מיקומים גלובליים)."
+      "יש לעדכן ולדייק את פרומפט הסינון של ה-AI או את רשימת מילות המפתח של תפקידי היעד, כדי למנוע הכללה של משרות חומרה/וולידציה (כגון Signal and Power Integrity) שאינן נופלות תחת פיתוח תוכנה.",
+      "יש לשפר את מנגנון הרינדור של דפי SPA וטעינת פלייברייט (Playwright), שכן אותרו מספר חברות מרכזיות כמו Amazon ו-Elbit שכשלו בטעינה ולא נמצאו בהן קישורי משרות.",
+      "יש לטפל בבעיות הגישה והחסימות (סגירת בקשות עם שגיאות 403 ו-429), בין היתר על ידי שימוש ב-Proxies או התאמת User-Agents, כדי לצמצם את כמות הכשלים שעומדת על 65 חברות."
     ],
     "second_judge": [
       {
@@ -261,246 +260,12 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "The role 'Implementation Specialist' (Implementation / System Analyst) does not match the target roles config (Software Development, Engineering, Backend, Frontend, Fullstack, Data, Automation, Integration)."
+        "reason": "The role 'Signal and Power Integrity Engineer' does not match the configured target roles (Software Development, Software Engineer, Graduate Software Engineer, Backend, Frontend, Fullstack, Data Engineering, Software Automation, Integration Development)."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-31T14:47:09.748615+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 294,
-        "failed_scrapes": 64,
-        "scrape_methods": {
-          "ats_api": 24,
-          "html": 266,
-          "playwright": 4,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 5,
-          "SPA": 8,
-          "429": 8,
-          "LinkedIn": 6,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 6,
-          "HTTP error 400": 1,
-          "404": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [
-          {
-            "name": "Papaya Global",
-            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 415,
-        "unseen_candidates": 371,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 173,
-        "rejected_location_gate": 80,
-        "rejected_closed_posting": 2,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Buildots",
-          "title": "Digital Construction Specialist Full-time London, UK Read more",
-          "page_location": "London, GB",
-          "url": "https://buildots.com/careers/E7.67A/"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        },
-        {
-          "company": "Fullpath",
-          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-          "page_location": "Location Type (from Google maps) / Country/Region",
-          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-        },
-        {
-          "company": "intuit",
-          "title": "Software Engineering",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/software-engineering/"
-        },
-        {
-          "company": "intuit",
-          "title": "Data Science",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/data-science/"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "apple",
-          "title": "CAD Software Developer Engineer",
-          "matched_phrase": "7+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "Firmware Bluetooth Engineer",
-          "matched_phrase": "5+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Kendago",
-          "url": "https://www.kendago.com/career/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 15,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "CAD Software Developer Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 7+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "Buildots",
-            "title": "Data Research Analyst Full Time Tel-Aviv Read more",
-            "url": "https://buildots.com/careers/96.77E/",
-            "location": "Tel-Aviv, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 4+ years"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "ריצת הזחילה הנוכחית הפעילה בהצלחה את מנגנוני הסינון והגיעה לאפס משרות מאושרות (final_approved_count: 0), בעיקר בשל דרישות ניסיון קשיחות (173 משרות נדחו עקב ניסיון מינימלי גבוה מ-2 שנים) וסינון מיקום (80 משרות). בנוסף, זוהו תקלות טכניות במספר אתרי SPA (כגון Amazon ו-Elbit) ובשגיאות 403 (24 חברות), המעידות על חסימות גישה או בעיות עיבוד עמודים.",
-      "recommendations": [
-        "יש להרחיב או להתאים את טווח שנות הניסיון המבוקש ב-config אם היעד הוא גיוס משרות ג'וניור בלבד, שכן 173 משרות נפסלו רק בשל רף הניסיון (min_yoe).",
-        "מומלץ לשפר את מנגנון הטיפול באתרי SPA ועמודים דינמיים כדי למנוע כישלונות חוזרים בזחילה (כפי שצוין בדוגמאות כמו Amazon ו-Elbit).",
-        "יש לבחון את חוקי סינון המיקום (location_gate), שכן 80 משרות נדחו בשל אי-התאמה לכאורה בזמן שחלק מהמיקומים כללו ישראל או ערים מרכזיות בו.",
-        "יש לטפל בשגיאות ה-403 הנפוצות (24 מקרים) באמצעות הוספת מנגנוני User-Agent מתקדמים או Proxy לעקיפת חסימות גישה לחברות."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-31T21:16:59.615834+00:00",
       "status": "completed",
@@ -1598,6 +1363,272 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "The role 'Implementation Specialist' (Implementation / System Analyst) does not match the target roles config (Software Development, Engineering, Backend, Frontend, Fullstack, Data, Automation, Integration)."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2027-01-02T19:38:58.067268+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 293,
+        "failed_scrapes": 65,
+        "scrape_methods": {
+          "ats_api": 25,
+          "html": 266,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 26,
+          "Network exception: ConnectionError": 5,
+          "SPA": 7,
+          "LinkedIn": 6,
+          "429": 8,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 5,
+          "404": 1,
+          "HTTP error 500": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 404,
+        "unseen_candidates": 356,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 166,
+        "rejected_location_gate": 77,
+        "rejected_closed_posting": 1,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "apple",
+          "title": "CAD Software Developer Engineer",
+          "matched_phrase": "7+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 14,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Mobileye",
+            "title": "Signal and Power Integrity Engineer",
+            "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+            "location": "Haifa",
+            "experience": "At least 2 years",
+            "text_snippet": "You will join a relatively small team of talented and experienced Signal/Power Integrity (SI/PI) & Electrical Validation engineers with wide scope of responsibility, from Pre-Silicon SI/PI simulations to Post-Silicon Electrical validation and debugging, covering all High-Speed interfaces and Power Delivery of Mobileye EyeQ ASIC products.\n\nWhat will your job look like:\nYou will deal with design, simulations, optimization and debugging of high-speed interfaces - like LPDDR4/5/6, PCIe Gen4/5, M/C/DPHY, Multi Giga-Bit Ethernet, High-Speed interfaces over Power Cables, Power Delivery Networks.\nYou "
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "Buildots",
+            "title": "Digital Construction Specialist Full-time London, UK Read more",
+            "url": "https://buildots.com/careers/E7.67A/",
+            "location": "London, GB",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: London, GB"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Mobileye",
+          "title": "Signal and Power Integrity Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+          "location": "Haifa",
+          "experience": "At least 2 years",
+          "text_snippet": "You will join a relatively small team of talented and experienced Signal/Power Integrity (SI/PI) & Electrical Validation engineers with wide scope of responsibility, from Pre-Silicon SI/PI simulations to Post-Silicon Electrical validation and debugging, covering all High-Speed interfaces and Power Delivery of Mobileye EyeQ ASIC products.\n\nWhat will your job look like:\nYou will deal with design, simulations, optimization and debugging of high-speed interfaces - like LPDDR4/5/6, PCIe Gen4/5, M/C/DPHY, Multi Giga-Bit Ethernet, High-Speed interfaces over Power Cables, Power Delivery Networks.\nYou ",
+          "reason": "The role 'Signal and Power Integrity Engineer' does not match the configured target roles (Software Development, Software Engineer, Graduate Software Engineer, Backend, Frontend, Fullstack, Data Engineering, Software Automation, Integration Development).",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת מכשלים משמעותיים בסינון משרות, שכן המשרה היחידה שאושרה על ידי המערכת נפסלת בשלב השיפוט השני עקב אי-התאמה לתפקידי היעד המוגדרים. בנוסף, ישנם צווארי בקבוק טכנולוגיים כמו כישלונות רינדור באתרי SPA (כמו אמזון ואלביט) וחסימות HTTP 403 המונעות גישה למספר חברות.",
+      "recommendations": [
+        "יש לעדכן ולדייק את פרומפט הסינון של ה-AI או את רשימת מילות המפתח של תפקידי היעד, כדי למנוע הכללה של משרות חומרה/וולידציה (כגון Signal and Power Integrity) שאינן נופלות תחת פיתוח תוכנה.",
+        "יש לשפר את מנגנון הרינדור של דפי SPA וטעינת פלייברייט (Playwright), שכן אותרו מספר חברות מרכזיות כמו Amazon ו-Elbit שכשלו בטעינה ולא נמצאו בהן קישורי משרות.",
+        "יש לטפל בבעיות הגישה והחסימות (סגירת בקשות עם שגיאות 403 ו-429), בין היתר על ידי שימוש ב-Proxies או התאמת User-Agents, כדי לצמצם את כמות הכשלים שעומדת על 65 חברות."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role 'Signal and Power Integrity Engineer' does not match the configured target roles (Software Development, Software Engineer, Graduate Software Engineer, Backend, Frontend, Fullstack, Data Engineering, Software Automation, Integration Development)."
         }
       ],
       "audit_status": "completed"
